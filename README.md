@@ -327,6 +327,7 @@ Bar charts displaying:
 | 📅 Table Booking         | Reservation availability |
 
 ---
+--- 📷 Dashboard Preview <img width="1292" height="741" alt="image" src="https://github.com/user-attachments/assets/34299fea-74bd-4874-9d5d-ea223eaebee7" /> <img width="1327" height="747" alt="image" src="https://github.com/user-attachments/assets/1b3acd0a-c162-43a2-a631-1b02c61204f5" /> ---
 
 # 💡 Major Insights
 
